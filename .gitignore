@@ -1,1 +1,10 @@
 tmp/
+.env*
+*.key
+*.pem
+.venv/
+node_modules/
+.codectx/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
